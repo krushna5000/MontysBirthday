@@ -4,7 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Happy Birthday Montya❤️</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>"
+    />
     <link
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
       rel="stylesheet"
@@ -67,7 +70,8 @@
         left: 0;
         right: 0;
         bottom: 0;
-        background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
           url("images/image.png");
         background-size: cover;
         background-position: center;
@@ -577,7 +581,6 @@
         color: #666;
       }
 
-
       /* ── Footer ── */
       footer {
         background: var(--deep);
@@ -634,8 +637,6 @@
           transform: translateY(-110vh) translateX(0) rotate(0deg);
         }
       }
-
-
 
       /* ── Responsive ── */
       @media (max-width: 768px) {
@@ -700,25 +701,47 @@
         transform: translateX(0);
       }
       @keyframes pulseGlow {
-        0% { box-shadow: 0 0 0 0 rgba(232, 98, 122, 0.7); }
-        70% { box-shadow: 0 0 0 15px rgba(232, 98, 122, 0); }
-        100% { box-shadow: 0 0 0 0 rgba(232, 98, 122, 0); }
+        0% {
+          box-shadow: 0 0 0 0 rgba(232, 98, 122, 0.7);
+        }
+        70% {
+          box-shadow: 0 0 0 15px rgba(232, 98, 122, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(232, 98, 122, 0);
+        }
       }
       @keyframes musicWave {
-        0%, 100% { transform: scale(1); }
-        50% { transform: scale(1.1); }
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.1);
+        }
       }
       @media (max-width: 768px) {
-        .music-control { bottom: 20px; right: 20px; width: 45px; height: 45px; }
-        .music-icon { font-size: 22px; }
+        .music-control {
+          bottom: 20px;
+          right: 20px;
+          width: 45px;
+          height: 45px;
+        }
+        .music-icon {
+          font-size: 22px;
+        }
       }
 
       /* ── Lock Screen Overlay ── */
       #lock-screen {
         position: fixed;
-        top: 0; left: 0;
-        width: 100%; height: 100%;
-        background: linear-gradient(rgba(42, 26, 46, 0.85), rgba(123, 63, 110, 0.85)), url('images/photo.png');
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background:
+          linear-gradient(rgba(42, 26, 46, 0.85), rgba(123, 63, 110, 0.85)),
+          url("images/photo.png");
         background-size: cover;
         background-position: center;
         z-index: 9999;
@@ -729,7 +752,9 @@
         color: #fff;
         text-align: center;
         padding: 20px;
-        transition: opacity 1s ease, visibility 1s;
+        transition:
+          opacity 1s ease,
+          visibility 1s;
       }
       #lock-screen.hidden {
         opacity: 0;
@@ -740,7 +765,7 @@
         animation: fadeInDown 1s ease;
       }
       .lock-title {
-        font-family: 'Playfair Display', serif;
+        font-family: "Playfair Display", serif;
         font-size: clamp(32px, 6vw, 54px);
         margin-bottom: 20px;
         color: var(--gold);
@@ -787,23 +812,34 @@
         animation: wobble 2s infinite ease-in-out;
       }
       @keyframes wobble {
-        0%, 100% { transform: rotate(-8deg); }
-        50% { transform: rotate(8deg); }
+        0%,
+        100% {
+          transform: rotate(-8deg);
+        }
+        50% {
+          transform: rotate(8deg);
+        }
       }
       @keyframes fadeInDown {
-        from { opacity: 0; transform: translateY(-30px); }
-        to { opacity: 1; transform: translateY(0); }
+        from {
+          opacity: 0;
+          transform: translateY(-30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
       }
     </style>
-
-
   </head>
   <body>
     <div id="lock-screen">
       <div class="lock-content">
         <span class="gift-icon">🎁</span>
         <h1 class="lock-title">Patience, My Love...</h1>
-        <p class="lock-sub">Something very special is waiting for you. It will be revealed in:</p>
+        <p class="lock-sub">
+          Something very special is waiting for you. It will be revealed in:
+        </p>
         <div class="lock-timer">
           <div class="timer-box">
             <span class="timer-num" id="lock-days">00</span>
@@ -822,7 +858,9 @@
             <span class="timer-label">Secs</span>
           </div>
         </div>
-        <p style="font-style: italic; opacity: 0.7; letter-spacing: 1px;">Can't wait to celebrate you! ❤️</p>
+        <p style="font-style: italic; opacity: 0.7; letter-spacing: 1px">
+          Can't wait to celebrate you! ❤️
+        </p>
       </div>
     </div>
 
@@ -837,7 +875,6 @@
     <audio id="birthday-song" loop preload="auto">
       <source src="images/music/setlove.mp3" type="audio/mpeg" />
     </audio>
-
 
     <!-- ── HERO ── -->
     <section class="hero">
@@ -979,9 +1016,7 @@
       <div class="message-inner">
         <span class="quote-mark">"</span>
         <p class="message-text js-reveal">
-          To the girl who holds my heart: may your day be as beautiful, kind,
-          and radiant as you are. I'm so lucky to have you by my side, and I
-          can't wait to celebrate many more birthdays together.
+          My dearest Montya, you are the missing piece to my soul. I promise you this: I will never let you go, and you will never have to face life alone. I will be right here with you, holding your hand and loving you unconditionally, until my very last breath.
         </p>
         <p class="message-from js-reveal">
           — Forever yours, with all my love ❤️
@@ -1025,7 +1060,6 @@
       </div>
     </div>
 
-
     <!-- ── FOOTER ── -->
     <footer>
       <span class="footer-cake">🎂</span>
@@ -1033,11 +1067,17 @@
       <p style="margin-top: 8px">
         Happy Birthday, Beautiful — You're <strong>everything to me!</strong> ❤️
       </p>
-      <p style="margin-top: 15px; font-size: 12px; opacity: 0.6; letter-spacing: 1px;">
+      <p
+        style="
+          margin-top: 15px;
+          font-size: 12px;
+          opacity: 0.6;
+          letter-spacing: 1px;
+        "
+      >
         Made with ❤️ by <strong>Krushna</strong>
       </p>
     </footer>
-
 
     <script>
       /* ── Confetti ── */
@@ -1181,7 +1221,6 @@
       }
       createBalloons();
 
-
       // Music Control Logic
       const musicToggle = document.getElementById("music-toggle");
       const musicIcon = document.getElementById("music-icon");
@@ -1203,7 +1242,7 @@
 
       // ── Lock Screen Logic ──
       function checkBirthday() {
-        const targetDate = new Date("May 03, 2026 00:00:00").getTime();
+        const targetDate = new Date("May 03, 2025 00:00:00").getTime();
         const now = new Date().getTime();
         const diff = targetDate - now;
         const lockScreen = document.getElementById("lock-screen");
@@ -1216,38 +1255,51 @@
             <p class="lock-sub" style="font-size: 22px; opacity: 1;">Today is all about you! ❤️</p>
           `;
 
-          // Automatic reveal after 2 seconds
+          // Automatic reveal after 2.5 seconds
           setTimeout(() => {
             lockScreen.classList.add("hidden");
             document.body.style.overflow = "auto";
 
-            // Attempt to play music
+            // Attempt to play music automatically
             const song = document.getElementById("birthday-song");
+            const musicToggle = document.getElementById("music-toggle");
+            const musicIcon = document.getElementById("music-icon");
+
             if (song) {
-              song.play().catch((e) => {
-                console.log("Auto-play blocked by browser. Music will start on next click.");
-                // Fallback: Play on next interaction
-                document.addEventListener('click', () => {
-                  song.play();
-                  document.getElementById("music-toggle").classList.add("playing");
-                  document.getElementById("music-icon").textContent = "♫";
-                }, { once: true });
-              });
+              const playPromise = song.play();
               
-              const musicToggle = document.getElementById("music-toggle");
-              if (musicToggle) {
-                musicToggle.classList.add("playing");
-                document.getElementById("music-icon").textContent = "♫";
+              if (playPromise !== undefined) {
+                playPromise.then(() => {
+                  // Playback started successfully
+                  isPlaying = true;
+                  if (musicToggle) musicToggle.classList.add("playing");
+                  if (musicIcon) musicIcon.textContent = "♫";
+                }).catch(error => {
+                  // Auto-play was prevented by the browser
+                  console.log("Auto-play prevented. Waiting for user interaction.");
+                  // We add a listener so ANY click on the page will start the music
+                  document.body.addEventListener('click', function startAudio() {
+                    song.play();
+                    isPlaying = true;
+                    if (musicToggle) musicToggle.classList.add("playing");
+                    if (musicIcon) musicIcon.textContent = "♫";
+                    document.body.removeEventListener('click', startAudio);
+                  }, { once: true });
+                });
               }
             }
 
             // Start celebration effects
             if (typeof pieces !== "undefined") {
-              pieces.forEach((p) => { p.vy *= 2.5; p.vx *= 2.5; });
+              pieces.forEach((p) => {
+                p.vy *= 2.5;
+                p.vx *= 2.5;
+              });
             }
 
             setTimeout(() => lockScreen.remove(), 1500);
-          }, 2500); // 2.5 second delay to see the birthday message
+          }, 2500);
+          
           return;
         }
 
@@ -1259,15 +1311,26 @@
         const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
         const s = Math.floor((diff % (1000 * 60)) / 1000);
 
-        document.getElementById("lock-days").textContent = String(d).padStart(2, "0");
-        document.getElementById("lock-hours").textContent = String(h).padStart(2, "0");
-        document.getElementById("lock-mins").textContent = String(m).padStart(2, "0");
-        document.getElementById("lock-secs").textContent = String(s).padStart(2, "0");
-        
+        document.getElementById("lock-days").textContent = String(d).padStart(
+          2,
+          "0",
+        );
+        document.getElementById("lock-hours").textContent = String(h).padStart(
+          2,
+          "0",
+        );
+        document.getElementById("lock-mins").textContent = String(m).padStart(
+          2,
+          "0",
+        );
+        document.getElementById("lock-secs").textContent = String(s).padStart(
+          2,
+          "0",
+        );
+
         setTimeout(checkBirthday, 1000);
       }
       checkBirthday();
-
     </script>
   </body>
 </html>
